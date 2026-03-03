@@ -1,0 +1,10 @@
+:root {
+  --bg: #050505;
+  --surface: #111111;
+  --accent: #f0c010;
+  --accent-strong: #ffd12a;
+  --text: #f5f5f5;
+  --muted: #a3a3a3;
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+}
